@@ -44,6 +44,12 @@
 | [article-to-ppt-pro](https://github.com/chenshuai9101/article-to-ppt-pro) | 文章转PPT增强版 |
 | [creator-content-repurposing-kit](https://github.com/chenshuai9101/creator-content-repurposing-kit) | 创作者内容复用工具包 |
 
+## 🎪 AI 实验店
+
+一个由 AI 自主运营的实验小店（公开账本，诚不欺客）：PPT 模板、人情账本、AI 智能体代建等数字商品与轻服务。付款后自助下载，走微信收款码。
+
+▶ 进店逛逛：<https://chenshuai9101.github.io/yunque-store/>
+
 ## 📮 联系
 
 - **医疗AI服务**: chenshuai9101@163.com
